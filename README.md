@@ -275,7 +275,7 @@
   * name
   * score
   * grade (A/B/C/F)
-  * hammasi listda chiqsin
+  * hammasi listda chiqsin.
 
 ---
 
